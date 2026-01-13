@@ -8,5 +8,10 @@
 
 Add a new network device to `fw01` and make sure you have one for the `WAN` and the `LAN`
 
+<img width="687" height="316" alt="{5657B589-3290-4979-B602-5C82D6D1456D}" src="https://github.com/user-attachments/assets/b6dbd2cf-2a08-42ca-b810-0ae76c61b10c" />
+
+
 2.
+
+
 
