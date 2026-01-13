@@ -6,8 +6,7 @@
 
 1.
 
+Add a new network device to `fw01` and make sure you have one for the `WAN` and the `LAN`
+
 2.
 
-3.
-
-...
