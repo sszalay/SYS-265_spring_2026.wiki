@@ -4,7 +4,7 @@
 
 ## labs:
 
-* [LAB 1](LAB-1)
+* [LAB00 Routing and Windows](LAB00-Routing-and-Windows)
 * [LAB 2](LAB-2)
 * [LAB 3](LAB-3)
 * [LAB 4](LAB-4)
