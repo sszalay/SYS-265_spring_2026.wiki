@@ -81,4 +81,22 @@ After making a new user and saving the pasword somewhere. Open that user in prop
 
 13.
 
+After logging back in open a web browser and type in `10.0.5.2` and login with `admin/pfsense`.
+
+<img width="526" height="415" alt="Screenshot 2026-01-19 at 4 18 54 PM" src="https://github.com/user-attachments/assets/0bf9d780-cd98-4b8b-82a2-ec39d9b113f7" />
+
+14.
+
+Follow the FW wizard and make the following changes:
+
+```
+hostname:fw01-yourfirstname
+Domain: yourfirstname.local
+Primary DNS Server 8.8.8.8
+Uncheck block RFC1918 Private Networks (Step 4)
+If you change the password, take steps to remember it
+```
+
+15.
+
 
