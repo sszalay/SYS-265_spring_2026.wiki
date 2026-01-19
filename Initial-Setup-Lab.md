@@ -215,4 +215,25 @@ Now go back on `wks01` to join it to the domain with the Named Domain User. If y
 
 <img width="446" height="357" alt="Screenshot 2026-01-19 at 6 47 54 PM" src="https://github.com/user-attachments/assets/b57a22be-4670-4f8b-bac2-dac1d9ccc62a" />
 
+28.
+
+### Deliverable 1:
+
+```
+Get-ADComputer -Filter *
+```
+
+<img width="571" height="561" alt="Screenshot 2026-01-19 at 6 54 26 PM" src="https://github.com/user-attachments/assets/09802d93-42ad-4336-938e-6243f3894eff" />
+
+### Deliverable 2:
+
+<img width="701" height="532" alt="Screenshot 2026-01-19 at 6 56 46 PM" src="https://github.com/user-attachments/assets/65dc358c-1462-4483-9f64-1def424cf5c3" />
+
+### Deliverable 3:
+
+
+### Deliverable 4:
+
+
+### Deliverable 5:
 
