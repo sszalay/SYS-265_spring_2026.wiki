@@ -165,3 +165,9 @@ ad01-scott
 
 22.
 
+When logging back into `mgmt01-scott` it should look like this.
+
+<img width="474" height="126" alt="Screenshot 2026-01-19 at 5 12 31 PM" src="https://github.com/user-attachments/assets/63d1648f-4dc7-470f-9585-7159562b41c5" />
+
+23.
+
