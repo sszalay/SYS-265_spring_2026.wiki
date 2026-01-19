@@ -165,9 +165,55 @@ ad01-scott
 
 22.
 
-When logging back into `mgmt01-scott` it should look like this.
+When logging back into `mgmt01-scott` it should look like this. And again Domain Admin creds.
 
 <img width="474" height="126" alt="Screenshot 2026-01-19 at 5 12 31 PM" src="https://github.com/user-attachments/assets/63d1648f-4dc7-470f-9585-7159562b41c5" />
 
 23.
+
+Next go to `Manage > Add Roles & Features`
+
+<img width="205" height="61" alt="Screenshot 2026-01-19 at 5 13 57 PM" src="https://github.com/user-attachments/assets/f772ee81-67ee-4bcf-9f2f-afa57807715b" />
+
+Then under `Features` check these boxes:
+
+<img width="466" height="309" alt="Screenshot 2026-01-19 at 6 13 49 PM" src="https://github.com/user-attachments/assets/1b15bc41-50b1-413f-a740-3f84fd327180" />
+
+24.
+
+Go to `Manage > Add Servers` then find `ad01-scott` and add it.
+
+<img width="636" height="488" alt="Screenshot 2026-01-19 at 5 22 22 PM" src="https://github.com/user-attachments/assets/676114ff-446b-4394-b556-ed8bd5f6079e" />
+
+25.
+
+Next in `Active Directory Users and Computers` we are going to create 2 new users:
+
+<img width="407" height="342" alt="Screenshot 2026-01-19 at 6 15 17 PM" src="https://github.com/user-attachments/assets/ebc6a52f-7a3f-438b-bc13-0afd87af95d1" />
+
+Add this one to Domain Admins group:
+
+<img width="420" height="357" alt="Screenshot 2026-01-19 at 6 18 19 PM" src="https://github.com/user-attachments/assets/a39a346f-e628-4273-85fe-c62b184903e8
+
+<img width="270" height="62" alt="Screenshot 2026-01-19 at 6 20 16 PM" src="https://github.com/user-attachments/assets/c3a7f14d-bd49-4ea4-a4d9-b9c3895ab262" />
+" />
+
+26.
+
+Now open `DNS Manager`. We need to make both A and PTR records for everything.
+
+First make a new Zone for Reverse Lookup:
+
+<img width="485" height="179" alt="Screenshot 2026-01-19 at 6 21 57 PM" src="https://github.com/user-attachments/assets/b1dc120e-3d0f-4785-ad14-61ca62cb4271" />
+
+Heres my reverse lookup zone after making the PTR records:
+
+<img width="429" height="100" alt="Screenshot 2026-01-19 at 6 25 21 PM" src="https://github.com/user-attachments/assets/5e2505cb-92ef-4626-9e8d-7efee789acf3" />
+
+27.
+
+Now go back on `wks01` to join it to the domain with the Named Domain User. If you get an error that says the ADDS could not be contacted go make sure that `wks01` DNS is pointing to `ad01-scott`.
+
+<img width="446" height="357" alt="Screenshot 2026-01-19 at 6 47 54 PM" src="https://github.com/user-attachments/assets/b57a22be-4670-4f8b-bac2-dac1d9ccc62a" />
+
 
