@@ -42,3 +42,12 @@ Now the `fw01` interfaces should look like this:
 
 7.
 
+To test that everything is setup correctly on `fw01` select shell and run:
+
+```
+ping 8.8.8.8
+```
+<img width="1033" height="160" alt="Screenshot 2026-01-19 at 3 49 09 PM" src="https://github.com/user-attachments/assets/610c2202-9c86-4a85-b286-da3f32895e15" />
+
+8.
+
