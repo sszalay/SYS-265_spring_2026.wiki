@@ -51,3 +51,4 @@ ping 8.8.8.8
 
 8.
 
+Now we switch to working on `wks01`. 
