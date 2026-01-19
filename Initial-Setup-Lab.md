@@ -51,4 +51,22 @@ ping 8.8.8.8
 
 8.
 
-Now we switch to working on `wks01`. 
+Now we switch to working on `wks01`. First add a network device connected to **LAN**.
+
+<img width="549" height="47" alt="Screenshot 2026-01-19 at 3 54 18 PM" src="https://github.com/user-attachments/assets/e2ed1817-b111-4fc6-b8d5-5bf35792ae94" />
+
+9.
+
+Change the host name to be `wks01-scott`
+
+<img width="239" height="169" alt="Screenshot 2026-01-19 at 3 59 18 PM" src="https://github.com/user-attachments/assets/82eede34-ec09-4762-8ce5-8bd16e33e167" />
+
+10.
+
+Set `wks01` IP, Subnet Mask, and Default Gateway.
+
+<img width="252" height="310" alt="Screenshot 2026-01-19 at 4 01 53 PM" src="https://github.com/user-attachments/assets/1a0dbfda-d63c-4410-baf1-4a9733474db9" />
+
+11.
+
+
