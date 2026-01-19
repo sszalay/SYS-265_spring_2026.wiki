@@ -121,3 +121,19 @@ Preferred DNS: 10.0.5.2
 Computer Name:  ad01-yourname
 Manual Windows Update
 ```
+
+18.
+
+After the reboot and invoke Powershell. Then run:
+
+```
+Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+```
+Then run this after:
+
+```
+Install-ADDSForest -DomainName scott.local
+```
+
+19.
+
