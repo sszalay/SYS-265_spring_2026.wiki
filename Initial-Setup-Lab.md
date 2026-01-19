@@ -193,10 +193,9 @@ Next in `Active Directory Users and Computers` we are going to create 2 new user
 
 Add this one to Domain Admins group:
 
-<img width="420" height="357" alt="Screenshot 2026-01-19 at 6 18 19 PM" src="https://github.com/user-attachments/assets/a39a346f-e628-4273-85fe-c62b184903e8
+<img width="420" height="357" alt="Screenshot 2026-01-19 at 6 18 19 PM" src="https://github.com/user-attachments/assets/a39a346f-e628-4273-85fe-c62b184903e8" />
 
 <img width="270" height="62" alt="Screenshot 2026-01-19 at 6 20 16 PM" src="https://github.com/user-attachments/assets/c3a7f14d-bd49-4ea4-a4d9-b9c3895ab262" />
-" />
 
 26.
 
