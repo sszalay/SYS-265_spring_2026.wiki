@@ -26,18 +26,19 @@ Set interfaces IPs and set the WAN interface to your assigned WAN IP.
 
 Don't forget to add the upstream gateway while doing the WAN interface.
 
-<img width="1080" height="130" alt="Screenshot 2026-01-19 at 3 44 11 PM" src="https://github.com/user-attachments/assets/fb53bfc4-c5d9-493e-8250-98173c85df52" />
-
+<img width="1038" height="126" alt="Screenshot 2026-01-19 at 3 45 33 PM" src="https://github.com/user-attachments/assets/58287a90-8944-46ed-87b9-55273488bb25" />
 
 5.
 
-Next set interface to `10.0.5.2`
+Next set LAN interface to `10.0.5.2`
 
+<img width="1033" height="73" alt="Screenshot 2026-01-19 at 3 46 12 PM" src="https://github.com/user-attachments/assets/49a2d11c-e811-4419-b9e9-f9d51dcb70e9" />
 
 6.
 
 Now the `fw01` interfaces should look like this:
 
+<img width="891" height="81" alt="Screenshot 2026-01-19 at 3 46 39 PM" src="https://github.com/user-attachments/assets/1b5bafc8-4214-4d94-8ff4-a42852bdda64" />
 
 7.
 
