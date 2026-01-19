@@ -137,3 +137,21 @@ Install-ADDSForest -DomainName scott.local
 
 19.
 
+Now were working on `mgmt01`. First add a network device and make it on the LAN.
+
+<img width="606" height="30" alt="Screenshot 2026-01-19 at 4 52 01 PM" src="https://github.com/user-attachments/assets/e8787e4d-d9da-4444-90a5-36fd5768ab8c" />
+
+20.
+
+Once were in `mgmt01` open up `sconfig` and change these settings:
+
+```
+Make updates manual
+MGMT01 should have the IP address of 10.0.5.10
+gateway of 10.0.5.2
+DNS should be set to the IP of the new DNS server
+Hostname should be mgmt01-firstname
+Join it to your domain
+```
+
+21.
