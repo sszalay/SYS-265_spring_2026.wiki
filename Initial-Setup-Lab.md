@@ -69,4 +69,16 @@ Set `wks01` IP, Subnet Mask, and Default Gateway.
 
 11.
 
+Next we need a new Named Local Admin so search `lusrmgr.msc` and open it.
+
+<img width="284" height="77" alt="Screenshot 2026-01-19 at 4 06 28 PM" src="https://github.com/user-attachments/assets/4592d7da-eb2a-4faa-bd77-0ce8a8b09ba3" />
+
+12.
+
+After making a new user and saving the pasword somewhere. Open that user in properties and the user to `Administrators`. After this you can reboot an log in as that new user.
+
+<img width="561" height="329" alt="Screenshot 2026-01-19 at 4 09 27 PM" src="https://github.com/user-attachments/assets/522a34fb-4ccd-407d-a651-c773f350ed37" />
+
+13.
+
 
