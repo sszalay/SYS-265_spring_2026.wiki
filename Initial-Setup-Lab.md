@@ -99,4 +99,25 @@ If you change the password, take steps to remember it
 
 15.
 
+Once done with that make sure you can ping `10.0.5.2` and `google.com`.
 
+<img width="540" height="490" alt="Screenshot 2026-01-19 at 4 24 23 PM" src="https://github.com/user-attachments/assets/ea4eab6f-5db8-4ac7-bedf-1e9725e1b566" />
+
+16.
+
+Next we are working on `ad01`. First edit the network device so that it is on LAN.
+
+<img width="549" height="35" alt="Screenshot 2026-01-19 at 4 25 53 PM" src="https://github.com/user-attachments/assets/26f4508d-4d30-47a0-98e9-c0fadbb2c5ab" />
+
+17.
+
+Once were in run `sconfig` and configure these settings:
+
+```
+IP:  10.0.5.5
+Netmask: 255.255.255.0
+Gateway: 10.0.5.2
+Preferred DNS: 10.0.5.2
+Computer Name:  ad01-yourname
+Manual Windows Update
+```
