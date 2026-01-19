@@ -155,3 +155,13 @@ Join it to your domain
 ```
 
 21.
+
+When joining `mgmt01-scott` to the domain you need Domain Admin creds I used:
+
+```
+Administrator
+ad01-scott
+```
+
+22.
+
