@@ -5,8 +5,8 @@
 ## labs:
 
 * [Initial Setup Lab](Initial-Setup-Lab)
-* [LAB 2](LAB-2)
-* [LAB 3](LAB-3)
+* [Network Management](Network-Management)
+* [DHCP](DHCP)
 * [LAB 4](LAB-4)
 * [LAB 5](LAB-5)
 * [LAB 6](LAB-6)
