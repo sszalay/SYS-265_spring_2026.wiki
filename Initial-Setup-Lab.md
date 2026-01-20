@@ -227,12 +227,30 @@ Get-ADComputer -Filter *
 
 ### Deliverable 2:
 
+```
+Get-ADUser -filter 'Name -like "scot*"' -Properties MemberOf
+```
+
 <img width="701" height="532" alt="Screenshot 2026-01-19 at 6 56 46 PM" src="https://github.com/user-attachments/assets/65dc358c-1462-4483-9f64-1def424cf5c3" />
 
 ### Deliverable 3:
 
+```
+Get-DnsServerClientAddress
+```
+
+<img width="783" height="277" alt="Screenshot 2026-01-19 at 6 58 41 PM" src="https://github.com/user-attachments/assets/f323c58b-c3a2-40fb-81b8-c673e0718f6f" />
+
+```
+Get-DnsServerResourceRecord -ZoneName scott.local -ComputerName ad01-scott -RRType A
+```
+
+<img width="880" height="293" alt="Screenshot 2026-01-19 at 7 00 26 PM" src="https://github.com/user-attachments/assets/30f70322-fb94-4465-a1a2-7f645c7530d0" />
+
 
 ### Deliverable 4:
+
+<img width="765" height="343" alt="Screenshot 2026-01-19 at 7 03 34 PM" src="https://github.com/user-attachments/assets/db97df09-4720-47c4-b781-2b35817fdf5e" />
 
 
 ### Deliverable 5:
