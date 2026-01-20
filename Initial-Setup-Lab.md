@@ -247,11 +247,18 @@ Get-DnsServerResourceRecord -ZoneName scott.local -ComputerName ad01-scott -RRTy
 
 <img width="880" height="293" alt="Screenshot 2026-01-19 at 7 00 26 PM" src="https://github.com/user-attachments/assets/30f70322-fb94-4465-a1a2-7f645c7530d0" />
 
-
 ### Deliverable 4:
+
+```
+Test-NetConnection champlain.edu -TraceRoute -Hops 3
+```
 
 <img width="765" height="343" alt="Screenshot 2026-01-19 at 7 03 34 PM" src="https://github.com/user-attachments/assets/db97df09-4720-47c4-b781-2b35817fdf5e" />
 
-
 ### Deliverable 5:
 
+```
+Get-DnsServerResourceRecord -ZoneName 5.0.10.in-addr.arpa -ComputerName ad01-scott -RRType PTR
+```
+
+<img width="907" height="224" alt="Screenshot 2026-01-19 at 7 11 17 PM" src="https://github.com/user-attachments/assets/72a9ab26-d6a7-46bc-b258-e170d1f2fcb8" />
