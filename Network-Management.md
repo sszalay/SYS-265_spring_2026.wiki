@@ -25,11 +25,7 @@ sudo hostnamectl set-hostname web01
 
 Then run `nmtui` and set the IP, Gateway, and DNS:
 
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-wks01-scott
---
-scott
-wks01
+<img width="302" height="120" alt="Screenshot 2026-02-19 at 3 02 39 PM" src="https://github.com/user-attachments/assets/9ecdb231-5460-40f4-9898-eee2d800e3a1" />
 
 3.
 
