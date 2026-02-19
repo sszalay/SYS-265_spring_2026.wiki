@@ -31,7 +31,13 @@ Then after this reboot and login as the new user.
 
 3.
 
+Next go onto `mgmt01` to create records for the `web01`.
 
+<img width="363" height="46" alt="Screenshot 2026-02-19 at 3 12 51 PM" src="https://github.com/user-attachments/assets/2acac195-17ee-4ae4-af3d-a31a40d224b1" />
+
+<img width="364" height="33" alt="Screenshot 2026-02-19 at 3 13 11 PM" src="https://github.com/user-attachments/assets/724ca059-a8c6-443a-a3f1-b48614604d73" />
+
+4.
 
 
 
