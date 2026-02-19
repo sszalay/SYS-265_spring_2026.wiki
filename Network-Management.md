@@ -23,9 +23,11 @@ sudo usermod -aG wheel scott
 sudo hostnamectl set-hostname web01
 ```
 
-Then run `nmtui` and set the IP, Gateway, and DNS:
+Then run `nmtui` and set the IP, Gateway, DNS, and domain.
 
-<img width="302" height="120" alt="Screenshot 2026-02-19 at 3 02 39 PM" src="https://github.com/user-attachments/assets/9ecdb231-5460-40f4-9898-eee2d800e3a1" />
+<img width="305" height="175" alt="Screenshot 2026-02-19 at 3 07 18 PM" src="https://github.com/user-attachments/assets/b7fd7f5d-a9f6-4d8b-acf6-5bc23db2934e" />
+
+Then after this reboot and login as the new user.
 
 3.
 
