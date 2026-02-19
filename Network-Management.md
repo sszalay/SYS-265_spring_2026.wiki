@@ -20,7 +20,7 @@ Once you've logged in on `web01` run these commands to create a new sudo user an
 sudo adduser scott
 sudo passwd scott
 sudo usermod -aG wheel scott
-sudo hostnamectl set-hostname web01
+sudo hostnamectl set-hostname web01-scott
 ```
 
 Then run `nmtui` and set the IP, Gateway, DNS, and domain.
