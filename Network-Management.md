@@ -8,3 +8,9 @@
 
 #### *Set up web01*
 
+First make sure that `web01` is cabled to LAN.
+
+<img width="458" height="96" alt="Screenshot 2026-02-19 at 2 53 10 PM" src="https://github.com/user-attachments/assets/a5ee7e7d-7094-4a1f-85e6-71e399a921d4" />
+
+2.
+
