@@ -23,6 +23,16 @@ sudo usermod -aG wheel scott
 sudo hostnamectl set-hostname web01
 ```
 
+Then run `nmtui` and set the IP, Gateway, and DNS:
+
+<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+wks01-scott
+--
+scott
+wks01
+
+3.
+
 
 
 
