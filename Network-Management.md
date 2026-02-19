@@ -14,3 +14,22 @@ First make sure that `web01` is cabled to LAN.
 
 2.
 
+Once you've logged in on `web01` run these commands to create a new sudo user and change the hostname:
+
+```
+sudo adduser scott
+sudo passwd scott
+sudo usermod -aG wheel scott
+sudo hostnamectl set-hostname web01
+```
+
+
+
+
+
+
+
+
+
+
+
