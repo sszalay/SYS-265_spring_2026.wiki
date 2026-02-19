@@ -1,4 +1,4 @@
-## LAB NAME:
+## Network Management
 
 *"extra information or network diagram"*
 
