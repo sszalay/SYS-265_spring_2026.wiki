@@ -22,10 +22,9 @@ sudo hostnamectl set-hostname web01-scott
 ```
 
 Then run `nmtui` and set the IP, Gateway, DNS, and domain.
+Then after this reboot and login as the new user.
 
 <img width="305" height="175" alt="Screenshot 2026-02-19 at 3 07 18 PM" src="https://github.com/user-attachments/assets/b7fd7f5d-a9f6-4d8b-acf6-5bc23db2934e" />
-
-Then after this reboot and login as the new user.
 
 Next go onto `mgmt01` to create records for the `web01`.
 
