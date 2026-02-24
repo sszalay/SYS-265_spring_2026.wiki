@@ -44,6 +44,9 @@ Then make sure it is on LAN.
 
 <img width="349" height="129" alt="Screenshot 2026-02-24 at 12 26 31 PM" src="https://github.com/user-attachments/assets/977c1d90-9dd3-4396-9ef8-e366b94aca04" />
 
+Then click the restart service button.
+
+<img width="86" height="42" alt="Screenshot 2026-02-24 at 12 27 36 PM" src="https://github.com/user-attachments/assets/e204e038-500b-4c9e-b06f-eed44d45da04" />
 
 
 
