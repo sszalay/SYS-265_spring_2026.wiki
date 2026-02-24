@@ -52,6 +52,10 @@ Then click the restart service button.
 
 #### *Configure nmon01*
 
+Add a new network device and cable it to the LAN.
+
+<img width="404" height="32" alt="Screenshot 2026-02-24 at 12 32 21 PM" src="https://github.com/user-attachments/assets/346c84dc-a578-4b7d-bb25-dee6170b60b6" />
+
 
 
 
