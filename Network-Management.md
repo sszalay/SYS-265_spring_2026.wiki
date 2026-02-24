@@ -48,6 +48,10 @@ Then click the restart service button.
 
 <img width="86" height="42" alt="Screenshot 2026-02-24 at 12 27 36 PM" src="https://github.com/user-attachments/assets/e204e038-500b-4c9e-b06f-eed44d45da04" />
 
+3.
+
+#### *Configure nmon01*
+
 
 
 
