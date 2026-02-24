@@ -36,6 +36,11 @@ Next go onto `mgmt01` to create records for the `web01`.
 
 #### *Configure fw01's SNMP Service*
 
+Hop on `mgmt01` and open the pfsense firewall in the browser. Then click services and SNMP.
+
+<img width="624" height="313" alt="Screenshot 2026-02-24 at 12 25 22 PM" src="https://github.com/user-attachments/assets/4da9b9dd-3b2f-4f2b-bbc7-604d67f112c5" />
+
+
 
 
 
