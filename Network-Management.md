@@ -40,6 +40,9 @@ Hop on `mgmt01` and open the pfsense firewall in the browser. Then click service
 
 <img width="624" height="313" alt="Screenshot 2026-02-24 at 12 25 22 PM" src="https://github.com/user-attachments/assets/4da9b9dd-3b2f-4f2b-bbc7-604d67f112c5" />
 
+Then make sure it is on LAN.
+
+<img width="349" height="129" alt="Screenshot 2026-02-24 at 12 26 31 PM" src="https://github.com/user-attachments/assets/977c1d90-9dd3-4396-9ef8-e366b94aca04" />
 
 
 
